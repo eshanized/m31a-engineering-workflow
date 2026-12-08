@@ -16,7 +16,15 @@ An M31A extension packaging core software engineering workflow skills from [Matt
 m31a extensions install https://github.com/eshanized/m31a-engineering-workflow
 ```
 
-Or browse and install interactively inside M31A via `/extensions explore`.
+View on the [M31A Extension Catalogue](https://m31a.tonmoyinfrastructure.org/extensions/m31a-engineering-workflow) or browse interactively inside M31A via `/extensions explore`.
+
+Manage the installed extension with:
+
+```bash
+m31a extensions list
+m31a extensions update m31a-engineering-workflow
+m31a extensions uninstall m31a-engineering-workflow
+```
 
 ## Usage Examples
 
